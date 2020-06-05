@@ -2,7 +2,7 @@
 
 In S.salar life cycle,two migration phases are particularly important: 
 * the run of smolt towards the ocean 
-* and the return of anadromous salmon homing toward their natal river. 
+* and the return of anadromous salmon toward their natal river (philopatry) or to other rivers (disperse). 
 
 ## Modeling
 
