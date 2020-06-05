@@ -3,6 +3,7 @@
 ![cycle](cycle.png)
 
 ## Biological processes
+
 IBASAM was developed to cover the entire life cycle of S. salar. Thereby processes can be split into specific phases of the life cycle depending on the yearly events and the phases at which they happen. We structured the model in 8 submodels (SM) corresponding to life cycle events and processes:
 1. [Reproduction and redd creation](Reproduction)
 2. [Emergence from the redds and individual birth](Emergence)
@@ -28,6 +29,8 @@ Once at sea, individuals grew in weight following a Gompertz function depending 
 Six months before reproduction time for riverine parr or returning time for anadromous individuals, the increase in fat content over a temporal window was used as conditioning variable triggering [maturation](Maturation). For an individual j, the binary indicator of the maturation status Matj was set to 1 when its ProjectedFatTheoryj value was above the threshold of maturation pFmidj. This threshold was represented as the phenotypic expression of an underlying genetically coded trait. The later varied individually with an average level dependent on the sex and location of the individual (in river vs. at sea). The ProjectedFatTheoryj was calculated as a linear projection of Fatj over 6 months given the daily rate of change in Fatj of the individual over an evaluation window (61 days in spring for riverine parr, 47 days in autumn for anadromous individuals at sea) (Thorpe et al. 1998). 
 
 The various thresholds (sex and location dependent) were [transmitted](Genetic) by the two parents of a fertilized egg to their progeny according to a bi-allelic multilocus system. Thus, for each threshold, each individual had two branches of 20 loci of 0 (unfavourable) or 1 (favourable) to code for the genetic value. The link between the genetic parameters and their phenotypic expression was controlled by a heritability value (h2). This heritability served to decompose the phenotypic variance of the thresholds between genetic and environmental components at the initialization of the simulations. The environmental variance was then applied on the phenotypic expression of the genetically coded thresholds (pFmid expression of gFmid with environmental noise). No mutations were assumed in the model.
+
+Anadromous can [migrate](Migrations) to their natal river  or [disperse](Migrations) into other populations. Hosting population decision is based on distance and attractivity (e.g. size of the basin).
 
 [Fishery](fishing) mortality on returning individuals was simulated by the removal of a proportion of each sea age class (1SW or MSW, base proportion of 15%) from the population at the end of summer step, that is after the observation of number of returns and proportions of MSW.
 
